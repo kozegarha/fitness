@@ -259,4 +259,83 @@ font-size:32px;
 
 }
 
+}@media(max-width:992px){
+
+.showcase-item{
+
+grid-template-columns:1fr;
+
+gap:40px;
+
+}
+
+.reverse{
+
+direction:rtl;
+
+}
+
+.gallery-hero-content h1{
+
+font-size:45px;
+
+}
+
+.showcase-text{
+
+text-align:center;
+
+}
+
+.showcase-text span{
+
+font-size:60px;
+
+}
+
+.showcase-text h2{
+
+font-size:34px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery-hero{
+
+height:70vh;
+
+}
+
+.gallery-hero-content h1{
+
+font-size:34px;
+
+}
+
+.gallery-cta h2{
+
+font-size:30px;
+
+}
+
+}@media(max-width:768px){
+
+#requestForm{
+
+grid-template-columns:1fr;
+
+padding:30px;
+
+}
+
+.input-box:nth-child(9),
+.input-box:nth-child(10){
+
+grid-column:auto;
+
+}
+
 }
